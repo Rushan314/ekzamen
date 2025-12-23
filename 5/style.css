@@ -1,0 +1,70 @@
+body {
+    background-color: rgb(18, 14, 34);
+}
+
+.pi {
+border-radius: 10px;
+background: rgba(19, 32, 53, 1);
+width: 362px;
+height: 389px;
+}
+
+.grid {
+    width: 900px;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+grid-template-rows: repeat(3,1fr);
+grid-column-gap: 30px;
+grid-row-gap: 30px;
+}
+
+.bigpi {
+border-radius: 10px;
+background: rgba(19, 32, 53, 1);
+grid-column-start:1  ;
+grid-column-end: 3;
+grid-row-start: 2;
+grid-row-end:  4;
+}
+
+
+.pages {
+width: 306px;
+height: 322px;
+margin-left: 224px;
+margin-top: 30px;
+}
+
+h3 {
+    color:rgba(255, 255, 255, 1);
+
+font-family: sans-serif;
+font-size: 25px;
+font-weight: 700;
+line-height: 125%;
+letter-spacing: 0%;
+text-align: center;
+margin: 10px 30px  10px 30px;
+}
+
+p {
+    color:rgba(255, 255, 255, 0.582);
+font-family: sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 160%;
+letter-spacing: 0%;
+text-align: center;
+margin: 10px 30px  10px 30px ;
+}
+ 
+.mp {
+ margin-left: 132px;
+margin-top: 30px;
+width: 98px;
+height: 103px;
+}
+
+.top_content{
+    margin-left: 650px;
+}

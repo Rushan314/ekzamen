@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.center {
+  padding-left: calc(50% - 570px);
+  padding-right: calc(50% - 570px);
+}
+
+.title {
+  border: 90px solid transparent;
+  font-family: "Elms Sans";
+  -o-border-image: url(/13/img/indian.png) 14% 20% stretch round;
+     border-image: url(/13/img/indian.png) 14% 20% stretch round;
+  border-width: 50px;
+}
+
+.text {
+  font-family: "Noto Serif";
+  border: 10px solid;
+  border-image-slice: 1;
+  border-width: 5px;
+  border-image-source: linear-gradient(to left, #00C853, #B2FF59);
+}/*# sourceMappingURL=style.css.map */

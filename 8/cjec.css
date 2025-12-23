@@ -1,0 +1,35 @@
+ 
+        #check {
+            display: none;
+        }
+
+
+        label {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        label::before {
+            content: '\f0c8'; 
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 400;
+            font-size: 20px;
+            color: #666;
+            transition: all 0.3s ease;
+        }
+        
+        .star-checkbox::before {
+            content: '\f005'; 
+            font-weight: 400;
+            color: #ccc;
+        }
+
+        .star-checkbox:checked + label::before {
+            content: '\f005'; 
+            font-weight: 900;
+            color: #FFD700;
+        }

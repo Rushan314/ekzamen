@@ -1,0 +1,108 @@
+@keyframes palchik-fly-1 {
+  0% {
+    left: -100px;
+    top: 59vh;
+  }
+  50% {
+    left: 7vw;
+    top: 9vh;
+  }
+  100% {
+    left: 100vw;
+    top: 73vh;
+  }
+}
+@keyframes palchik-fly-2 {
+  0% {
+    left: -100px;
+    top: 80vh;
+  }
+  50% {
+    left: 35vw;
+    top: 43vh;
+  }
+  100% {
+    left: 100vw;
+    top: 85vh;
+  }
+}
+@keyframes palchik-fly-3 {
+  0% {
+    left: -100px;
+    top: 38vh;
+  }
+  50% {
+    left: 28vw;
+    top: 90vh;
+  }
+  100% {
+    left: 100vw;
+    top: 21vh;
+  }
+}
+@keyframes palchik-fly-4 {
+  0% {
+    left: -100px;
+    top: 60vh;
+  }
+  50% {
+    left: 36vw;
+    top: 43vh;
+  }
+  100% {
+    left: 100vw;
+    top: 70vh;
+  }
+}
+body {
+  counter-reset: count;
+  height: 100vh;
+  margin: 0;
+  background-image: url(fon.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.counte-info {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  color: white;
+}
+.counte-info::before {
+  content: counter(count);
+}
+
+.palchik {
+  position: absolute;
+}
+.palchik__img {
+  width: 100px;
+}
+.palchik_1 {
+  animation: palchik-fly-1 5s ease-in 1s both;
+}
+.palchik_2 {
+  animation: palchik-fly-2 5s ease-in 2s both;
+}
+.palchik_3 {
+  animation: palchik-fly-3 5s ease-in 3s both;
+}
+.palchik_4 {
+  animation: palchik-fly-4 5s ease-in 4s both;
+}
+
+.palchik-check {
+  position: absolute;
+  visibility: hidden;
+  left: -9999999999999;
+}
+.palchik-check:checked {
+  counter-increment: count;
+}
+.palchik-check:checked ~ label {
+  display: none;
+}/*# sourceMappingURL=style.css.map */
